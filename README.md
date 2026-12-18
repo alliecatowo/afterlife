@@ -1,5 +1,7 @@
 # AFTERLIFE
 
+[![CI](https://github.com/alliecatowo/afterlife/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/afterlife/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/alliecatowo/afterlife)](https://github.com/alliecatowo/afterlife/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **Every future leaves a trace.**
 
 <p align="center">
@@ -476,3 +478,7 @@ scripts and full logs behind every number above.
   themes, rules, multiplayer, export, audio, cinematic mode, the tour,
   achievements), shortcuts, how it works, and verification. Built from
   `site/**`, deployed alongside the app.
+
+## License
+
+[MIT](LICENSE)
