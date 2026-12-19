@@ -19,9 +19,13 @@ async function freshPanel() {
 
 beforeEach(() => {
   window.localStorage.clear();
+  // jsdom 31.3 implements matchMedia and reports a light colour scheme; pin
+  // "no light preference" so the default theme doesn't depend on the DOM shim.
+  vi.stubGlobal('matchMedia', (query: string) => ({ matches: false, media: query, addEventListener() {}, removeEventListener() {} }));
 });
 afterEach(() => {
   cleanup();
+  vi.unstubAllGlobals();
   window.localStorage.clear();
 });
 
